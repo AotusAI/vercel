@@ -1,6 +1,6 @@
 {
   "name": "vercel",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Diagnose Vercel deployments and build logs from evidence; OAuth MCP disabled until connected.",
   "author": {
     "name": "Aotus"
